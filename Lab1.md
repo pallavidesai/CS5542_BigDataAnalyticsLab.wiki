@@ -61,7 +61,15 @@ Plot graph using matplot lib
 
 ## Input and Output Screenshots
 
-Statistics 
+### Statistics 
+
+### Image Statistics based on each word(Signal, Sign, Stop, Parking, exit) after the processing.
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/piechart.PNG)
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/Statistics1.PNG)
+
+### Number of captions filter out of total dataset 
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/Statistics1.PNG)
 
@@ -70,6 +78,12 @@ Statistics
 * SIFT addresses the problem of  matching features with  changing scale and rotation.
 * It is used widely for recognizing  objects from image databases
 * Since we want to detect a object using database in our project, we will perform SIFT 
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/SIFTCode1.PNG)
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/SIFTCode2.PNG)
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/SIFTCode3.PNG)
 
 
 ## SIFT Output
