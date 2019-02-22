@@ -29,5 +29,56 @@
 * To performing image Statistics based on each word after the processing
 * To perform SIFT Feature Extraction on traffic image 
 
+## Approach 
+
+Importing dataset as file
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/openfile_sbu.PNG)
+
+Stop words 
+
+https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/stopword1.PNG
+
+Punctuation 
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/punct1.PNG)
+
+Removing stop words and punctuation
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/stopword2.PNG) 
+
+Tokenization 
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/Tokenisation.PNG)
+
+Lemmetization 
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/lemmit.PNG)
+
+Plot graph using matplot lib 
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/matplotlib.PNG)
+
+## Input and Output Screenshots
+
+Statistics 
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/Statistics1.PNG)
+
+## SIFT Output
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/sift1.PNG)
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/sift2.PNG)
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/sift3.PNG)
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/sift4.PNG)
+
+References 
+
+* https://matplotlib.org/gallery/pie_and_polar_charts/pie_features.html#sphx-glr-gallery-pie-and-polar-charts-pie-features-py
+
+
  
 
