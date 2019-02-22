@@ -102,7 +102,11 @@ Plot graph using matplot lib
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/sift4.PNG)
 
-References 
+## Conclusion
+
+
+
+## References 
 
 * https://matplotlib.org/gallery/pie_and_polar_charts/pie_features.html#sphx-glr-gallery-pie-and-polar-charts-pie-features-py
 
