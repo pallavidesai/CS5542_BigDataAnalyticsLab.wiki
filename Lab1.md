@@ -35,15 +35,15 @@ Importing dataset as file
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/openfile_sbu.PNG)
 
-Stop words 
+Stop words are downloaded from nltk. Now stop_words will contain all stop words of English 
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/stopword1.PNG)
 
-Punctuation 
+All the Punctuation - ? : ! . , ; are initialized , in next steps these are removed from captions when filtering   
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/punct1.PNG)
 
-Removing stop words and punctuation
+After tokenization 
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/stopword2.PNG) 
 
@@ -65,19 +65,36 @@ Statistics
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/Statistics1.PNG)
 
+## SIFT - Scale Invariant Feature Transform
+
+* SIFT addresses the problem of  matching features with  changing scale and rotation.
+* It is used widely for recognizing  objects from image databases
+* Since we want to detect a object using database in our project, we will perform SIFT 
+
+
 ## SIFT Output
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/sift1.PNG)
 
+### Finding the characteristic scale of the blob
+
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/sift2.PNG)
 
+### Key point matching
+
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/sift3.PNG)
+
+### Threshold on value at DOG peak and on ratio of principal curvatures
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/sift4.PNG)
 
 References 
 
 * https://matplotlib.org/gallery/pie_and_polar_charts/pie_features.html#sphx-glr-gallery-pie-and-polar-charts-pie-features-py
+
+* https://www.datacamp.com/community/tutorials/stemming-lemmatization-python
+
+
 
 
  
