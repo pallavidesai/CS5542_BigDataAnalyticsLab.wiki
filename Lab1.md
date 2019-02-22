@@ -37,7 +37,7 @@ Importing dataset as file
 
 Stop words 
 
-https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/stopword1.PNG
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/stopword1.PNG)
 
 Punctuation 
 
