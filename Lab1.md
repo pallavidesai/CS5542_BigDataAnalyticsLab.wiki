@@ -6,6 +6,7 @@
 **Submitted by:**
 
 **Name : Pallavi Desai**
+
 **Class ID : 5**
 
 ## Contents of this document
@@ -34,25 +35,27 @@
 
 ### Data set used : SBU Dataset
 
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/dataset.JPG)
+
 * SBU data set caption text file is read using .read(). 
 * Each line of the file is a single caption. 
 * We will split each lines, perform tokenization and lemmatization and filter captions 
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/openfile_sbu.PNG)
 
-Stop words are downloaded from nltk. Now stop_words will contain all stop words of English 
+* Stop words are downloaded from nltk. Now stop_words will contain all stop words of English 
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/stopword1.PNG)
 
-All the Punctuation - ? : ! . , ; are initialized , in next steps these are removed from captions when filtering   
+* All the Punctuation - ? : ! . , ; are initialized , in next steps these are removed from captions when filtering   
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/punct1.PNG)
 
-Each line in the file is Tokenized using word_tokenize() and the line is broken into tokens and stored in lists.
+* Each line in the file is Tokenized using word_tokenize() and the line is broken into tokens and stored in lists.
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/Tokenisation.PNG)
 
-Punctuaion and stop words are removed from tokenized list. 
+* Punctuaion and stop words are removed from tokenized list. 
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/stopword2.PNG) 
 
@@ -62,15 +65,23 @@ Punctuaion and stop words are removed from tokenized list.
 * The caption which contains these keywords are written to the new output file 
 * Corresponding image url is written to other text file.
 
-![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/L ab1/docs/lemmit.PNG)
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/lemmit.PNG)
 
-Plot graph using matplot lib 
-
-Number of captions captured for each keywords are counted and passed to pie chart and bar chart and plotted using matplot library.
+* Number of captions captured for each keywords are counted and passed to pie chart and bar chart and plotted using matplot library.
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/matplotlib.PNG)
 
 ## Input and Output Screenshots
+
+### Output 
+
+Filtered caption dataset 
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/output1.PNG)
+
+Filtered Image dataset
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/output2.PNG)
 
 ### Statistics 
 
@@ -86,16 +97,15 @@ Number of captions captured for each keywords are counted and passed to pie char
 
 ## SIFT - Scale Invariant Feature Transform
 
-* SIFT addresses the problem of  matching features with  changing scale and rotation.
-* It is used widely for recognizing  objects from image databases
+* SIFT solves the complexity of matching features with  changing scale and rotation.
+* It is used widely for recognizing  objects from large image databases
 * Since we want to detect a object using database in our project, we will perform SIFT 
+
+## Code of SIFT
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/SIFTCode1.PNG)
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/SIFTCode2.PNG)
-
-![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/SIFTCode3.PNG)
-
 
 ## SIFT Output
 
@@ -115,7 +125,9 @@ Number of captions captured for each keywords are counted and passed to pie char
 
 ## Conclusion
 
-
+* We prepared own own dataset for project by filtering SBU dataset 
+* We used basic NLP (Tokenization, Lemmatization) on top of image captions to achieve that 
+* We successfully performed SIFT Feature Extraction
 
 ## References 
 
