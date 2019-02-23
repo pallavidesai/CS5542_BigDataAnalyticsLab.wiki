@@ -5,7 +5,8 @@
 
 **Submitted by:**
 
-**Pallavi Desai	        5**
+**Name : Pallavi Desai**
+**Class ID : 5**
 
 ## Contents of this document
 
@@ -31,7 +32,11 @@
 
 ## Approach 
 
-Importing dataset as file
+### Data set used : SBU Dataset
+
+* SBU data set caption text file is read using .read(). 
+* Each line of the file is a single caption. 
+* We will split each lines, perform tokenization and lemmatization and filter captions 
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/openfile_sbu.PNG)
 
@@ -43,19 +48,25 @@ All the Punctuation - ? : ! . , ; are initialized , in next steps these are remo
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/punct1.PNG)
 
-After tokenization 
-
-![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/stopword2.PNG) 
-
-Tokenization 
+Each line in the file is Tokenized using word_tokenize() and the line is broken into tokens and stored in lists.
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/Tokenisation.PNG)
 
-Lemmetization 
+Punctuaion and stop words are removed from tokenized list. 
 
-![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/lemmit.PNG)
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/stopword2.PNG) 
+
+* Each tokenized word is passed to lemmatizer.lemmatize() function, where each word is lemmatized.
+* Each lemmatized word is filtered by using traffic keywords.
+* I have filtered it for 5 keywords they are Signal, Sign, Stop, Parking, exit
+* The caption which contains these keywords are written to the new output file 
+* Corresponding image url is written to other text file.
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/L ab1/docs/lemmit.PNG)
 
 Plot graph using matplot lib 
+
+Number of captions captured for each keywords are counted and passed to pie chart and bar chart and plotted using matplot library.
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/matplotlib.PNG)
 
