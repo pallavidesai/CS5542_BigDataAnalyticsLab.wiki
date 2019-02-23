@@ -20,9 +20,7 @@
 
 ## Introduction
 
-* This document is a part of Lab Assignment #1 submitted by Pallavi Desai(Class Id 5), graduate student at University of Missouri Kansas City. 
-* The lab assignment carried out under Python and BigData Analytics and Application course(CS5542) taught by Dr. Yungyug Lee along with Mayanka, Rohit and Shravanthi.
-* This document contains documentation of creation of dataset(Traffic caption and images) for our project using SBU dataset and performimg SIFT on traffic image.
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/intro.JPG)
 
 ## Objective
 
@@ -131,9 +129,7 @@ Filtered Image dataset
 
 ## References 
 
-* https://matplotlib.org/gallery/pie_and_polar_charts/pie_features.html#sphx-glr-gallery-pie-and-polar-charts-pie-features-py
-
-* https://www.datacamp.com/community/tutorials/stemming-lemmatization-python
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/references.JPG)
 
 
 
