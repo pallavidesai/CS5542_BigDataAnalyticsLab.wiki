@@ -41,15 +41,14 @@
 ### Filtered Sub dataset generated: 
 ### Key words : Signal, Sign, Stop, Parking, Exit
 
-![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/output1.PNG)
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/output2.PNG)
-![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/Statistics1.PNG)
 
-### Download images with script 
+### Download images with script : 
+* Sub dataset contains URL of images we need. We download these images using python script.
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab2/documents/download.JPG)
 
-Downloaded images in folder and keep them ready to send to show and tell model 
+* Download images in folder and keep them ready to send to show and tell model 
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab2/documents/imgsDirectory.JPG)
 
@@ -71,10 +70,6 @@ Downloaded images in folder and keep them ready to send to show and tell model
 
 
 ## Conclusion
-
-* We prepared own own dataset for project by filtering SBU dataset 
-* We used basic NLP (Tokenization, Lemmatization) on top of image captions to achieve that 
-* We successfully performed SIFT Feature Extraction
 
 ## References 
 
