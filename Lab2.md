@@ -64,16 +64,25 @@
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab2/documents/inferenceOutput.JPG)
 
-## Input and Output Screenshots
+## Accuracy Measure 
 
-### Output
+## Using BLEU Accuracy Measure 
 
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab2/documents/BLUEAccuracy.JPG)
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab2/documents/Bluecode.JPG)
+
+## Using ROUGE Accuracy Measure 
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab2/documents/Rouge.JPG)
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab2/documents/rougecode2.JPG)
 
 ## Conclusion
 
 ## References 
 
-![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/references.JPG)
+https://machinelearningmastery.com/calculate-bleu-score-for-text-python/
 
 
 
