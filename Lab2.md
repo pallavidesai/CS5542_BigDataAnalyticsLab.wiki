@@ -1,7 +1,7 @@
 
 # Big Data Analytics and Applications Lab 2
 
-**Submitted On 03/10/2019**
+**Submitted On 03/11/2019**
 
 **Submitted by:**
 
@@ -112,11 +112,7 @@ We have included the model using which we will train our model
 
 ## References 
 
-* https://machinelearningmastery.com/calculate-bleu-score-for-text-python/
-
-* https://rxnlp.com/how-rouge-works-for-evaluation-of-summarization-tasks/#.XIb0_iJKjIU
-
-* https://github.com/pcyin/PyRouge
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab2/documents/references.JPG)
 
 
 
