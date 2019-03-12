@@ -33,6 +33,7 @@
 * To generate captions for your own dataset using the Show and Tell model 
 * Generate 4 captions for each image 
 * Report your accuracy in BLEU measures
+* Report your accuracy in ROGUE measures
 
 ## Approach 
 
@@ -103,6 +104,11 @@ We have included the model using which we will train our model
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab2/documents/rougecode2.JPG)
 
 ## Conclusion
+
+* According to BLEU the accuracy of model is low. 
+* BLEU value ranges from 0 to 1. 1 being most accurate and 0 being not accurate at all.
+* Here we are getting average of 0.2 accuracy which is not good enough
+* According to ROUGE precision of image is around 0.3
 
 ## References 
 
