@@ -11,7 +11,7 @@
 
 ## Demo of Code
 
-* https://youtu.be/-xxqwiJOHS8
+*  https://youtu.be/9JoA8FAACkw
 
 ## Contents of this document
 
@@ -25,7 +25,7 @@
 ## Introduction
 
 * This document contains lab 2 assignment of big data analytics course 
-* Description of Show and tell model implemented using inception model for traffic related images is included  
+* Description of Show and tell model implemented using coco model for traffic related images is included  
 * Validation is being done for caption generated from show and tell model using 4 validation techniques which will be described in this document.
 
 ## Objective
