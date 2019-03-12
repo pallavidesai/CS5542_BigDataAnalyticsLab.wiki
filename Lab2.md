@@ -18,13 +18,15 @@
 1.	Introduction
 2.	Objective
 3.	Approaches
-5.	Input/Output Screenshot
+5.	Validation techniques
 6.	Conclusion
 7.	References
 
 ## Introduction
 
-![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/intro.JPG)
+* This document contains lab 2 assignment of big data analytics course 
+* Description of Show and tell model implemented using inception model for traffic related images is included  
+* Validation is being done for caption generated from show and tell model using 4 validation techniques which will be described in this document.
 
 ## Objective
 
@@ -43,7 +45,7 @@
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab1/docs/output2.PNG)
 
-### Download images with script : 
+### Downloading images with script : 
 * Sub dataset contains URL of images we need. We download these images using python script.
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab2/documents/download.JPG)
@@ -51,6 +53,11 @@
 * Download images in folder and keep them ready to send to show and tell model 
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab2/documents/imgsDirectory.JPG)
+
+## Including the model:
+We have included the model using which we will train our model 
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab2/documents/model.JPG)
 
 ### Pass these images to show and tell model
 
@@ -66,13 +73,30 @@
 
 ## Accuracy Measure 
 
-## Using BLEU Accuracy Measure 
+## Using BLEU Accuracy Measure
+
+* Stands for Bilingual Evaluation Understudy
+* BLEU is a score for comparing a candidate translation to reference translations.
+* NLTK has  sentence_bleu()  function to perform the reference  
+* There is a function called  corpus_bleu() to calculate BLEU Scores 
+* We can specify weight of different n-grams 
+* The code below depicts how it generated and real captions are passed to BLEU function 
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab2/documents/BLUEAccuracy.JPG)
+
+## BLEU Evaluation Output 
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab2/documents/Bluecode.JPG)
 
 ## Using ROUGE Accuracy Measure 
+
+* Stands for Recall-Oriented Understudy for Gisting Evaluation
+* It is a Metrics for evaluating automatic summarization of texts
+* It is compares an automatically produced summary
+* ROUGE Accuracy Measure goes following output 
+1. Precision 
+2. Recall 
+3. F Score
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab2/documents/Rouge.JPG)
 
@@ -82,7 +106,11 @@
 
 ## References 
 
-https://machinelearningmastery.com/calculate-bleu-score-for-text-python/
+* https://machinelearningmastery.com/calculate-bleu-score-for-text-python/
+
+* https://rxnlp.com/how-rouge-works-for-evaluation-of-summarization-tasks/#.XIb0_iJKjIU
+
+* https://github.com/pcyin/PyRouge
 
 
 
