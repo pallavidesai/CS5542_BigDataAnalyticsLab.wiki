@@ -15,12 +15,7 @@
 
 ## Contents of this document
 
-1.	Introduction
-2.	Objective
-3.	Approaches
-5.	Validation techniques
-6.	Conclusion
-7.	References
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab2/documents/content.JPG)
 
 ## Introduction
 
