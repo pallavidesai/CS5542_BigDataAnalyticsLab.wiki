@@ -3,7 +3,9 @@
 
 ## Introduction 
 
-
+* This document contains explanation about lab 3 implementation 
+* We have built show and tell model for our data set 
+* We are also doing unsupervised learning on our dataset as part of our lab. 
 
 ## Objective 
 
@@ -45,6 +47,24 @@
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/loadClean.JPG)
 
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/11.JPG)
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/22.JPG)
+
+## Model
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/77.JPG)
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/33.JPG)
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/44.JPG)
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/55.JPG)
+
+## Generation of caption
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/66.JPG)
+
 ## Output of model 
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/1.JPG)
@@ -65,11 +85,16 @@
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/8.JPG)
  
-## Data Analytics based on Unsupervised Learning
+## Data Analytics based on Unsupervised Learning 
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/9.JPG)
 
 ## Output 
+
+* We are doing classification using k-means clustering 
+* Caption data is fed is fed as input 
+* Number of clusters is equal to 5
+* K-means clustering does classification and assign each caption to it's appropriate categories. 
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/10.JPG)
 
