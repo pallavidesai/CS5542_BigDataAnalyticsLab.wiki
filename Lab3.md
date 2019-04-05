@@ -45,9 +45,34 @@
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/loadClean.JPG)
 
+## Output of model 
 
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/1.JPG)
 
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/2.JPG)
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/3.JPG)
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/4.JPG)
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/5.JPG)
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/6.JPG)
+
+## Caption generated and BLEU score 
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/7.JPG)
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/8.JPG)
  
+## Data Analytics based on Unsupervised Learning
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/9.JPG)
+
+## Output 
+
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/10.JPG)
+
 
 
 
