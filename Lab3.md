@@ -16,12 +16,7 @@
 
 ## Objective 
 
-### Image Caption Generator
-* To create our own Show and Tell Model using dataset
-* To generate captions for own dataset using the Show and Tell model
-* Report accuracy in BLEU, CIDER, METEOR and ROGUE measures
-### Data Analytics based on Unsupervised Learning
-* Perform analytics on our own dataset using a Machine Learning and Deep Learning based Unsupervised Learning
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/objective.JPG)
 
 ## Approach 
 
