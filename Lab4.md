@@ -55,6 +55,9 @@
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab4/documents/5.JPG)
 
+* These images are then fed to show and tell model.
+
+
 ## Conclusion 
 
 * Image segmentation of training images increased accuracy of our model
