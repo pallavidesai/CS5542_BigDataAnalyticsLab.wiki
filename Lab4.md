@@ -25,12 +25,15 @@
 * Image segmentation creates a pixel-wise mask for each object in the image. 
 * This technique gives us a far more granular understanding of the object in the image.
 
+## Comparison 
 
+### Case 1 : Results of show and tell model before doing image segmentation 
 
+ 
+### Case 2 : Results of show and tell model before doing image segmentation 
 
+## Approach 
 
-
-  
 
 
 
