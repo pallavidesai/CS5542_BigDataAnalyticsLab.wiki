@@ -30,26 +30,34 @@
 
 ### Case 1 : Results of show and tell model before doing image segmentation 
 
+## BLEU Score before segmentation of training data : 0.1776
+
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab4/documents/2.JPG)
  
 ### Case 2 : Results of show and tell model before doing image segmentation 
+
+## BLEU Score after segmentation of training data : 0.887
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab4/documents/3.JPG)
 
 ## Approach 
 
-k-means can segment the objects in the image and give impressive results.
-This code snippet shows number of clusters it takes and how it divides into clusters of pixel.
+* k-means can segment the objects in the image and give impressive results.
+* This code snippet shows number of clusters it takes and how it divides into clusters of pixel.
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab4/documents/1.JPG)
 
-For example this image is fed to the model 
+* For example this image is fed to the model 
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab4/documents/4.JPG)
 
-Segmented output using clustering (output of the model)
+* Segmented output using clustering (output of the model)
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab4/documents/5.JPG)
+
+## Conclusion 
+
+* Image segmentation of training images increased accuracy of our model
 
 
 ## References 
