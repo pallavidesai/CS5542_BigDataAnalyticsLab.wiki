@@ -8,7 +8,8 @@
 
 * To perform image segmentation on training images 
 * After performing image segmentation these images are passed to show and tell model.
-* To calculate accuracy using BLUE and ROUGE
+* To Caption is generated using show and tell model 
+* To calculate accuracy using BLEU score 
 
 ## Introduction 
 
@@ -37,9 +38,16 @@
 
 ## Approach 
 
+k-means can segment the objects in the image and give impressive results.
+This code snippet shows number of clusters it takes and how it divides into clusters of pixel.
+
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab4/documents/1.JPG)
 
+For example this image is fed to the model 
+
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab4/documents/4.JPG)
+
+Segmented output using clustering (output of the model)
 
 ![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab4/documents/5.JPG)
 
