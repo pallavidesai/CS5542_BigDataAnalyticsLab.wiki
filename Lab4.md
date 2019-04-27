@@ -1,0 +1,40 @@
+# Big Data Analytics Lab 4
+
+### Submitted By: Pallavi Desai 
+### Class ID: 5
+
+
+## Objective 
+
+* To perform image segmentation on training images 
+* After performing image segmentation these images are passed to show and tell model.
+* To calculate accuracy using BLUE and ROUGE
+
+## Introduction 
+
+* We need to do image localization when there are many objects in one image. We need to identify the location of a single object in the given image using image localization.
+* To do this we need to use the concept of object detection
+* Before doing object detection we need to image segmentation for the purpose to achieve
+* This lab work includes work that does image segmentation using clustering concept. 
+
+## What is image segmentation
+
+* Image are divided into various parts called segments.
+* By dividing the image into segments, we can make use of the important segments for processing the image.
+* Grouping together the pixels that have similar attributes using image segmentation is being done here. 
+* Image segmentation creates a pixel-wise mask for each object in the image. 
+* This technique gives us a far more granular understanding of the object in the image.
+
+
+
+
+
+
+  
+
+
+
+
+## References 
+
+* https://www.analyticsvidhya.com/blog/2019/04/introduction-image-segmentation-techniques-python/
