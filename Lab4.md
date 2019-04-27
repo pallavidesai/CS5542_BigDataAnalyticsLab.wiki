@@ -20,11 +20,7 @@
 
 ## What is image segmentation
 
-* Image are divided into various parts called segments.
-* By dividing the image into segments, we can make use of the important segments for processing the image.
-* Grouping together the pixels that have similar attributes using image segmentation is being done here. 
-* Image segmentation creates a pixel-wise mask for each object in the image. 
-* This technique gives us a far more granular understanding of the object in the image.
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab4/documents/2.JPG)
 
 ## Comparison 
 
