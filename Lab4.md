@@ -29,13 +29,19 @@
 
 ### Case 1 : Results of show and tell model before doing image segmentation 
 
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab4/documents/2.JPG)
  
 ### Case 2 : Results of show and tell model before doing image segmentation 
 
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab4/documents/3.JPG)
+
 ## Approach 
 
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab4/documents/1.JPG)
 
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab4/documents/4.JPG)
 
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab4/documents/5.JPG)
 
 
 ## References 
