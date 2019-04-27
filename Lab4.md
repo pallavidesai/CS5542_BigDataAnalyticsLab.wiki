@@ -20,7 +20,7 @@
 
 ## What is image segmentation
 
-![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab4/documents/2.JPG)
+![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsLab/blob/master/Lab4/documents/6.JPG)
 
 ## Comparison 
 
